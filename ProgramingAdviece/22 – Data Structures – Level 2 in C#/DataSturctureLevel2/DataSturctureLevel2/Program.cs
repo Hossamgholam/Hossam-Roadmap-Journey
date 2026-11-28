@@ -104,6 +104,8 @@ namespace DataSturctureLevel2
              * */
             #endregion
 
+
+
             #region lesson 2 Boxing and unboxing
             /*
              * boxing
@@ -465,7 +467,6 @@ namespace DataSturctureLevel2
                       
                       But remember that insertion/removal can be expensive.
              * */
-
             //key value not sorted
             #region Lesson 6  Dictionary
             #region Lesson 5 HashTable
