@@ -133,6 +133,7 @@ namespace DataSturctureLevel2
 
             #endregion
 
+
             #region lesson 3 intro to collections
             /*
              * what is collection ?
@@ -447,7 +448,7 @@ namespace DataSturctureLevel2
 
             #endregion
             #endregion
-
+           
 
 
             /*
@@ -468,8 +469,8 @@ namespace DataSturctureLevel2
                       But remember that insertion/removal can be expensive.
              * */
             //key value not sorted
-            #region Lesson 6  Dictionary
-            #region Lesson 5 HashTable
+
+            #region  Lesson 5 HashTable
             /*
             ==================== Hashtable ====================
 
@@ -493,25 +494,29 @@ namespace DataSturctureLevel2
             */
 
             #region Code
-            //Hashtable Table =new Hashtable();
-            //Table.Add("Hossam", 22);
-            //Table.Add("Ahmed", 22);
-            //Table.Add("ali",23);
-            //Table.Add("Emain", 27);
-            //Table.Add("Salah", 35);
-            //Table.Add("mohamed", 40);
 
-            //Console.WriteLine($"my name is :hossam and my Age is:{Table["Hossam"]}");
-
-
-            //foreach (DictionaryEntry item in Table)
-            //{
-            //    Console.WriteLine($"my name is :{item.Key} and my Age is {item.Value}");
-            //}
+              //Hashtable Table =new Hashtable();
+              //Table.Add("Hossam", 22);
+              //Table.Add("Ahmed", 22);
+              //Table.Add("ali",23);
+              //Table.Add("Emain", 27);
+              //Table.Add("Salah", 35);
+              //Table.Add("mohamed", 40);
+              
+              //Console.WriteLine($"my name is :hossam and my Age is:{Table["Hossam"]}");
+              
+              
+              //foreach (DictionaryEntry item in Table)
+              //{
+              //    Console.WriteLine($"my name is :{item.Key} and my Age is {item.Value}");
+              //}
             #endregion
 
 
             #endregion
+
+            //
+            #region Lesson 6  Dictionary
             /*
             ==================== Dictionary ====================
 
@@ -1284,7 +1289,7 @@ namespace DataSturctureLevel2
             #endregion
 
 
-
+            
 
 
 
@@ -5559,7 +5564,7 @@ namespace DataSturctureLevel2
             #endregion
 
             
-
+            
             
 
            

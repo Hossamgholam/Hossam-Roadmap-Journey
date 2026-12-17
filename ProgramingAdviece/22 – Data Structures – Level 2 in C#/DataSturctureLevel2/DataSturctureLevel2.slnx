@@ -1,5 +1,4 @@
 <Solution>
-  <Project Path="BinaryTee/BinaryTee.csproj" Id="2ff99ed9-80da-4348-8e62-9264b5c20d6e" />
   <Project Path="DataSturctureLevel2/DataSturctureLevel2.csproj" Id="cdec4825-2f3d-4b14-82b4-83ba12ad4956" />
   <Project Path="Graph/Graphs.csproj" Id="53d5ed2a-34a7-4c47-8eda-7fce0dbec936" />
   <Project Path="IComparable/IComparable.csproj" Id="bfb37156-157f-4a0b-9788-de1e418eb088" />
