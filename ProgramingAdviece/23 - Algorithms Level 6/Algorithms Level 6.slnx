@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="Algorithms Level 6/Searching.csproj" Id="a9ea3b76-0870-4ed5-80a4-958fd5720e19" />
-  <Project Path="ConsoleApp1/Sorting.csproj" Id="1b1f313c-d38f-4f02-b564-7e52d9e1374d" />
+  <Project Path="Searching/Searching.csproj" Id="a9ea3b76-0870-4ed5-80a4-958fd5720e19" />
+  <Project Path="Sorting/Sorting.csproj" Id="1b1f313c-d38f-4f02-b564-7e52d9e1374d" />
 </Solution>
